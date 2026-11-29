@@ -90,7 +90,7 @@ Please see the [tests data folder](./application/tests/test_data) for examples o
 
 Carney RM. DYCAST early warning system for dengue virus risk areas, Ribeirão Preto, Brazil. In review at Interface Focus; invited contribution for special theme issue 'The Dengue Prevention Toolbox: Integrating Biological, Social and Technological Strategies for Sustainable Control'. medRxiv preprint: https://doi.org/10.64898/2026.11.18.26368416
 
-Carney, R. M., Ahearn, S. C., McConchie, A., Glaser, C., Jean, C., Barker, C., Park, B., et al. 2011. Early Warning System for West Nile Virus Risk Areas, California, USA. Emerging Infectious Diseases 17, no. 8 (August): 1445–1454. https://www.cdc.gov/eid/content/17/8/100411.htm.
+Carney, R. M., Ahearn, S. C., McConchie, A., Glaser, C., Jean, C., Barker, C., Park, B., et al. 2011. Early Warning System for West Nile Virus Risk Areas, California, USA. Emerging Infectious Diseases 17, no. 8 (August): 1445–1454. https://stacks.cdc.gov/view/cdc/24178.
 
 Carney, R. M. 2010. GIS-based early warning system for predicting high-risk areas of dengue virus transmission, Ribeirão Preto, Brazil. Masters Thesis, Yale University. https://search.proquest.com/openview/e8950d7a3aaf656dfb676e0a86c7987e/1?pq-origsite=gscholar&cbl=18750&diss=y
 
@@ -98,7 +98,7 @@ Theophilides, C. N., E. S. Binkowski, S. C. Ahearn, & W. S. Paul. 2008. A Compar
 
 Theophilides, C. N., S. C. Ahearn, E. S. Binkowski, W. S. Paul, & K. Gibbs. 2006. First evidence of West Nile virus amplification and relationship to human infections. International Journal of Geographical Information Science 20, no. 1: 103–115. https://www.tandfonline.com/doi/abs/10.1080/13658810500286968.
 
-Theophilides, C. N., S. C. Ahearn, S. Grady, & M. Merlino. 2003. Identifying West Nile virus risk areas: the dynamic continuous-area space-time system. American Journal of Epidemiology 157, no. 9: 843–854. http://aje.oxfordjournals.org/content/157/9/843.short.
+Theophilides, C. N., S. C. Ahearn, S. Grady, & M. Merlino. 2003. Identifying West Nile virus risk areas: the dynamic continuous-area space-time system. American Journal of Epidemiology 157, no. 9: 843–854. https://aje.oxfordjournals.org/content/157/9/843.short.
 
 
 ## Contact
