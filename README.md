@@ -36,18 +36,6 @@ This will start a cycle of 1. importing data, 2. generating risk predictions, an
 
 ## Parameters
 
-**Zika min**  
-spatial: 600 meters  
-temporal: 38 days  
-close space: 100 meters  
-close time: 4 days  
-
-**Zika max**  
-spatial: 800 meters  
-temporal: 38 days  
-close space: 200 meters  
-close time: 4 days  
-
 **dengue min (Carney 2010)**  
 spatial: 600 meters  
 temporal: 28 days  
@@ -68,6 +56,17 @@ close space: 402 meters
 close time: 3 days  
 threshold: 15 reports  
 
+**Zika min**  
+spatial: 600 meters  
+temporal: 38 days  
+close space: 100 meters  
+close time: 4 days  
+
+**Zika max**  
+spatial: 800 meters  
+temporal: 38 days  
+close space: 200 meters  
+close time: 4 days  
 
 
 ## Requirements
