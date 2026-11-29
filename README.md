@@ -94,7 +94,7 @@ Carney, R. M., Ahearn, S. C., McConchie, A., Glaser, C., Jean, C., Barker, C., P
 
 Carney, R. M. 2010. GIS-based early warning system for predicting high-risk areas of dengue virus transmission, Ribeirão Preto, Brazil. Masters Thesis, Yale University. https://search.proquest.com/openview/e8950d7a3aaf656dfb676e0a86c7987e/1
 
-Theophilides, C. N., E. S. Binkowski, S. C. Ahearn, & W. S. Paul. 2008. A Comparison of two Significance Testing Methodologies for the Knox Test. International Journal of Geoinformatics 4(3). https://bit.ly/2LCjYhs
+Theophilides, C. N., E. S. Binkowski, S. C. Ahearn, & W. S. Paul. 2008. A Comparison of two Significance Testing Methodologies for the Knox Test. International Journal of Geoinformatics 4(3). https://docs.wixstatic.com/ugd/9006a7_5c37ac33eb2d48fca9e02585341c28c4.pdf
 
 Theophilides, C. N., S. C. Ahearn, E. S. Binkowski, W. S. Paul, & K. Gibbs. 2006. First evidence of West Nile virus amplification and relationship to human infections. International Journal of Geographical Information Science 20, no. 1: 103–115. https://www.tandfonline.com/doi/abs/10.1080/13658810500286968
 
