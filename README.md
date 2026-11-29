@@ -87,7 +87,9 @@ DYCAST is built for PostgreSQL 9.6 and PostGIS 2.3.
 Please see the [tests data folder](./application/tests/test_data) for examples of input data. Be sure to follow this format in terms of header row and column order/count.
 
 
-## Articles about the DYCAST system:
+## Articles about the DYCAST system: 
+
+Carney RM. DYCAST early warning system for dengue virus risk areas, Ribeirão Preto, Brazil. In review at Interface Focus; invited contribution for special theme issue 'The Dengue Prevention Toolbox: Integrating Biological, Social and Technological Strategies for Sustainable Control'. medRxiv preprint: doi.org/10.64898/2026.11.18.26368416
 
 Carney, R. M., Ahearn, S. C., McConchie, A., Glaser, C., Jean, C., Barker, C., Park, B., et al. 2011. Early Warning System for West Nile Virus Risk Areas, California, USA. Emerging Infectious Diseases 17, no. 8 (August): 1445–1454. http://www.cdc.gov/eid/content/17/8/100411.htm.
 
